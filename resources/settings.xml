@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings>
+    <!-- Основной переключатель режима -->
+    <setting id="zeroconf_search"
+             type="bool"
+             default="false"
+             label="Use Zeroconf discovery" />
+
+    <!-- Настройки для ручного режима (показываются только когда zeroconf_search выключен) -->
+    <setting id="remote_ip"
+             type="text"
+             default="192.168.1.8"
+             label="Remote Kodi IP"
+             visible="!eq(-1,true)" />
+
+    <setting id="remote_port"
+             type="number"
+             default="8080"
+             label="Remote Kodi Port"
+             visible="!eq(-2,true)" />
+
+    <!-- Общие настройки -->
+    <setting id="check_interval"
+             type="number"
+             default="60"
+             label="Check interval (seconds)"
+             minimum="5"
+             maximum="360" />
+
+    <setting id="show_notifications"
+             type="bool"
+             default="true"
+             label="Show notifications" />
+</settings>

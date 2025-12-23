@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="plugin.kodi.multiroom" version="1.0.0" provider-name="YourName">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests" version="2.22.0+matrix.1"/>
+  </requires>
+  <extension point="xbmc.service" library="resources/lib/service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <summary>Multiroom Kodi Player</summary>
+    <description>Продолжайте просмотр на другом устройстве Kodi</description>
+  </extension>
+</addon>
